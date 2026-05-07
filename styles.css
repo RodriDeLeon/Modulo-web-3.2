@@ -1,0 +1,245 @@
+/* RESET GENERAL */
+/* Elimina márgenes y espacios automáticos */
+/* Hace que todos los elementos se comporten igual */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Activa el desplazamiento suave */
+html{
+    scroll-behavior: smooth;
+}
+
+/* CONFIGURACIÓN GENERAL */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #1c1c1c;
+    color: #e5e5e5;
+    line-height: 1.6;
+
+    /* Espacio para el menú lateral */
+    margin-left: 260px;
+}
+
+/* MENÚ LATERAL FIJO */
+header{
+    background: #111111;
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 30px 20px;
+    z-index: 1000;
+    box-shadow: 5px 0 15px rgba(0,0,0,0.5);
+    overflow-y: auto;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+nav ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* BOTONES DEL MENÚ */
+nav a{
+    color: white;
+    text-decoration: none;
+    background: #2f2f2f;
+    padding: 14px;
+    border-radius: 12px;
+    transition: 0.3s;
+    font-weight: bold;
+    display: block;
+    text-align: center;
+}
+
+/* EFECTO HOVER */
+nav a:hover{
+    background: #4b4b4b;
+    transform: translateX(5px);
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container{
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    position: relative;
+    z-index: 2;
+}
+
+/* TÍTULOS */
+h2{
+    margin-bottom: 20px;
+    color: #d6d6d6;
+    font-size: 42px;
+}
+
+/* TARJETAS */
+.card{
+    background: #2a2a2a;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+/* ANIMACIÓN DE TARJETAS */
+.card:hover{
+    transform: scale(1.02);
+    background: #353535;
+}
+
+/* BOTONES */
+button{
+    background: #4d4d4d;
+    border: none;
+    padding: 12px 18px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* EFECTO HOVER DE BOTONES */
+button:hover{
+    background: #666666;
+}
+
+/* HERO / PORTADA */
+.hero{
+    min-height: 100vh;
+    position: relative;
+    z-index: 1;
+
+    /* Imagen de portada */
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("informatica.jpg") no-repeat center center/cover;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+/* TÍTULO PRINCIPAL */
+.hero h1{
+    font-size: 70px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* SUBTÍTULO */
+.hero h2{
+    font-size: 40px;
+    max-width: 900px;
+    margin-bottom: 20px;
+}
+
+/* TEXTO DE PORTADA */
+.hero p{
+    font-size: 25px;
+    max-width: 900px;
+}
+
+/* FORMULARIO */
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+/* INPUTS Y TEXTAREA */
+input,
+textarea{
+    margin-bottom: 12px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: #2d2d2d;
+    color: white;
+}
+
+/* FOOTER */
+footer{
+    text-align: center;
+    padding: 25px;
+    background: #111111;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #cfcfcf;
+}
+
+/* ANIMACIONES */
+.animar{
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+/* ELEMENTOS VISIBLES */
+.animar.visible{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* EVITA QUE EL MENÚ TAPE LAS SECCIONES */
+#mision,
+#vision,
+#objetivos,
+#valores,
+#principios,
+#producto,
+#inicio,
+#mantenimiento,
+#hardware,
+#software,
+#seguridad,
+#redes,
+#herramientas,
+#conclusion{
+    scroll-margin-top: 30px;
+}
+
+/* RESPONSIVE */
+/* Ajusta el diseño en celulares */
+@media(max-width: 900px){
+    body{
+        margin-left: 0;
+    }
+
+    header{
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 15px;
+    }
+
+    nav ul{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1{
+        font-size: 45px;
+    }
+
+    .hero h2{
+        font-size: 28px;
+    }
+
+    .hero p{
+        font-size: 18px;
+    }
+}
